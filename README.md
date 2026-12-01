@@ -2,6 +2,8 @@
 
 This repository contains the required notebooks, source code, executed reports, and visual artifacts for both assignments.
 
+Repository: https://github.com/vvirani1908/agentic-data-analysis
+
 ## Datasets
 
 - **Part 1A — Tabular:** [NYC Airbnb Open Data](https://www.kaggle.com/datasets/dgomonov/new-york-city-airbnb-open-data), predicting cleaned listing price.
