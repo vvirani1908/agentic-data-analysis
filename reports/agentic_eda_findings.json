@@ -1,0 +1,100 @@
+{
+  "tabular": {
+    "kind": "tabular",
+    "shape": [
+      48895,
+      16
+    ],
+    "dtypes": {
+      "id": "int64",
+      "name": "str",
+      "host_id": "int64",
+      "host_name": "str",
+      "neighbourhood_group": "str",
+      "neighbourhood": "str",
+      "latitude": "float64",
+      "longitude": "float64",
+      "room_type": "str",
+      "price": "int64",
+      "minimum_nights": "int64",
+      "number_of_reviews": "int64",
+      "last_review": "str",
+      "reviews_per_month": "float64",
+      "calculated_host_listings_count": "int64",
+      "availability_365": "int64"
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "finding": "last_review has 20.6% missing values",
+        "recommendation": "impute inside a pipeline or drop only with domain justification"
+      },
+      {
+        "severity": "medium",
+        "finding": "reviews_per_month has 20.6% missing values",
+        "recommendation": "impute inside a pipeline or drop only with domain justification"
+      },
+      {
+        "severity": "medium",
+        "finding": "host_id has 3.1% IQR outliers",
+        "recommendation": "inspect domain validity before robust clipping"
+      },
+      {
+        "severity": "medium",
+        "finding": "longitude has 5.8% IQR outliers",
+        "recommendation": "inspect domain validity before robust clipping"
+      },
+      {
+        "severity": "medium",
+        "finding": "price has 6.1% IQR outliers",
+        "recommendation": "inspect domain validity before robust clipping"
+      },
+      {
+        "severity": "medium",
+        "finding": "minimum_nights has 13.5% IQR outliers",
+        "recommendation": "inspect domain validity before robust clipping"
+      },
+      {
+        "severity": "medium",
+        "finding": "number_of_reviews has 12.3% IQR outliers",
+        "recommendation": "inspect domain validity before robust clipping"
+      },
+      {
+        "severity": "medium",
+        "finding": "reviews_per_month has 4.6% IQR outliers",
+        "recommendation": "inspect domain validity before robust clipping"
+      },
+      {
+        "severity": "medium",
+        "finding": "calculated_host_listings_count has 14.5% IQR outliers",
+        "recommendation": "inspect domain validity before robust clipping"
+      }
+    ]
+  },
+  "timeseries": {
+    "kind": "timeseries",
+    "shape": [
+      1462,
+      5
+    ],
+    "dtypes": {
+      "date": "str",
+      "meantemp": "float64",
+      "humidity": "float64",
+      "wind_speed": "float64",
+      "meanpressure": "float64"
+    },
+    "findings": [
+      {
+        "severity": "medium",
+        "finding": "wind_speed has 2.1% IQR outliers",
+        "recommendation": "inspect domain validity before robust clipping"
+      },
+      {
+        "severity": "info",
+        "finding": "date span is 2013-01-01 to 2017-01-01",
+        "recommendation": "use chronological validation"
+      }
+    ]
+  }
+}

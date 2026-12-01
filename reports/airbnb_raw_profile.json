@@ -1,0 +1,37 @@
+{
+  "source": "AB_NYC_2019.csv",
+  "rows": 48895,
+  "columns": 16,
+  "duplicate_rows": 0,
+  "missing_values": {
+    "name": 16,
+    "host_name": 21,
+    "last_review": 10052,
+    "reviews_per_month": 10052
+  },
+  "price": {
+    "min": 0.0,
+    "max": 10000.0,
+    "median": 106.0,
+    "mean": 152.7206871868289,
+    "nonpositive_rows": 11,
+    "iqr_q1": 69.0,
+    "iqr_q3": 175.0,
+    "iqr_upper_bound": 334.0,
+    "iqr_outlier_rows": 2972
+  },
+  "category_counts": {
+    "neighbourhood_group": {
+      "Manhattan": 21661,
+      "Brooklyn": 20104,
+      "Queens": 5666,
+      "Bronx": 1091,
+      "Staten Island": 373
+    },
+    "room_type": {
+      "Entire home/apt": 25409,
+      "Private room": 22326,
+      "Shared room": 1160
+    }
+  }
+}

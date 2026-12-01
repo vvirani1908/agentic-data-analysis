@@ -1,0 +1,43 @@
+{
+  "raw": {
+    "rows": 48895,
+    "columns": 16,
+    "duplicates": 0,
+    "missing": {
+      "id": 0,
+      "name": 16,
+      "host_id": 0,
+      "host_name": 21,
+      "neighbourhood_group": 0,
+      "neighbourhood": 0,
+      "latitude": 0,
+      "longitude": 0,
+      "room_type": 0,
+      "price": 0,
+      "minimum_nights": 0,
+      "number_of_reviews": 0,
+      "last_review": 10052,
+      "reviews_per_month": 10052,
+      "calculated_host_listings_count": 0,
+      "availability_365": 0
+    }
+  },
+  "clean_rows": 45912,
+  "models": {
+    "ridge": {
+      "MAE_log": 0.30136187065720377,
+      "RMSE_log": 0.3852474074123284,
+      "R2_log": 0.5392880717569424
+    },
+    "random_forest": {
+      "MAE_log": 0.260534921338455,
+      "RMSE_log": 0.3429142329606702,
+      "R2_log": 0.6349763279158562
+    },
+    "clustering": {
+      "k": 4,
+      "silhouette": 0.2730371446661377
+    },
+    "anomaly_rows_removed": 460
+  }
+}

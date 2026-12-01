@@ -1,0 +1,30 @@
+{
+  "raw": {
+    "rows": 1462,
+    "columns": 5,
+    "missing": {
+      "date": 0,
+      "meantemp": 0,
+      "humidity": 0,
+      "wind_speed": 0,
+      "meanpressure": 0
+    }
+  },
+  "clean_rows": 1432,
+  "date_start": "2013-01-31",
+  "date_end": "2017-01-01",
+  "models": {
+    "ridge": {
+      "MAE": 6.723597668313298,
+      "RMSE": 62.70700285915108,
+      "R2": -120.40696221597466
+    },
+    "random_forest": {
+      "MAE": 1.1704815002932971,
+      "RMSE": 1.4771823484702107,
+      "R2": 0.9326279559560201
+    }
+  },
+  "regime_clusters": 3,
+  "anomaly_rows": 15
+}
