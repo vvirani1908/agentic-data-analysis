@@ -25,6 +25,6 @@ Install dependencies with `pip install -r requirements.txt`, upload the relevant
 
 ## Video walkthrough
 
-Combined Part 1 + Part 2 walkthrough: `YOUTUBE_URL_COMBINED`
+Combined Part 1 + Part 2 walkthrough: [Watch on YouTube](https://youtu.be/nNUM4hCnCnc)
 
-Replace this placeholder after uploading the combined YouTube video. The video should show both notebook workflows, code snippets, results, and the end-to-end user journeys.
+The video shows both notebook workflows, code snippets, results, and the end-to-end user journeys.
