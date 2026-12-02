@@ -23,9 +23,8 @@ Repository: https://github.com/vvirani1908/agentic-data-analysis
 
 Install dependencies with `pip install -r requirements.txt`, upload the relevant Kaggle CSV files, and run the notebooks from top to bottom. In Colab, upload the CSVs directly into the active session when prompted.
 
-## Video links
+## Video walkthrough
 
-- Part 1 walkthrough: `YOUTUBE_URL_PART_1`
-- Part 2 agentic EDA walkthrough: `YOUTUBE_URL_PART_2`
+Combined Part 1 + Part 2 walkthrough: `YOUTUBE_URL_COMBINED`
 
-Replace these placeholders after uploading the required YouTube videos.
+Replace this placeholder after uploading the combined YouTube video. The video should show both notebook workflows, code snippets, results, and the end-to-end user journeys.
